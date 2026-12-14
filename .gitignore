@@ -1,0 +1,15 @@
+# Release builds live on GitHub Releases, never in git (repo size + Pages bandwidth).
+/release/
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.zip
+*.deb
+*.rpm
+*.AppImage
+*.flatpak
+*.apk
+*.aab
+.DS_Store
+.claude/

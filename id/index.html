@@ -36,6 +36,46 @@
       <p>Salaty menampilkan lima waktu salat harian di mana pun Anda berada, mengumandangkan azan tepat waktu, dan bekerja sepenuhnya secara offline. Tanpa iklan, tanpa akun, dan tanpa pelacakan, serta kami tidak mengumpulkan data. Salaty juga punya pelacak salat opsional, dengan salat sunah, medali, dan target pribadi, yang tetap ada di ponsel Anda.</p>
       <p><a class="btn-play" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Dapatkan di Google Play</a></p>
     </section>
+    <section id="download" aria-labelledby="download-title">
+      <h2 id="download-title">Unduh</h2>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <h3>Android &amp; Wear OS</h3>
+          <p class="muted">Ponsel dan jam tangan Wear OS</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Dapatkan di Google Play</a>
+        </li>
+        <li class="dl-card">
+          <h3>Windows</h3>
+          <p class="muted">Windows 10 dan 11, 64-bit</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Setup.exe">Unduh untuk Windows</a>
+          <a class="dl-alt" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Portable.zip">Versi portabel .zip (tanpa instalasi)</a>
+        </li>
+        <li class="dl-card">
+          <h3>macOS</h3>
+          <p class="muted">macOS 13 atau lebih baru, Apple silicon dan Intel</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-macOS-Universal.dmg">Unduh untuk macOS</a>
+        </li>
+        <li class="dl-card">
+          <h3>Linux</h3>
+          <p class="muted">Ubuntu 22.04 atau lebih baru, dan sistem berbasis Debian lainnya</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Linux.deb">Unduh .deb</a>
+        </li>
+      </ul>
+      <p class="muted">Versi iPhone dan Apple Watch sedang direncanakan.</p>
+      <details>
+        <summary>Catatan instalasi dan cara memeriksa unduhan</summary>
+        <p><strong>Windows:</strong> Windows mungkin menampilkan “Windows melindungi PC Anda”, karena aplikasi belum ditandatangani secara digital. Klik <strong>Info selengkapnya</strong>, lalu <strong>Tetap jalankan</strong>.</p>
+        <p><strong>macOS:</strong> Saat pertama kali, macOS mungkin mengatakan tidak dapat memeriksa Salaty, karena belum dinotarisasi oleh Apple. Buka <strong>Pengaturan Sistem → Privasi &amp; Keamanan</strong>, gulir ke bawah, lalu klik <strong>Tetap Buka</strong>.</p>
+        <p><strong>Linux:</strong> Pasang dengan: <code dir="ltr">sudo apt install ./Salaty-Linux.deb</code></p>
+        <p>Untuk memastikan file Anda utuh, bandingkan sidik jari SHA-256-nya dengan yang ada di <a href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/SHA256SUMS.txt" dir="ltr">SHA256SUMS.txt</a></p>
+        <ul class="cmds">
+          <li>Windows (PowerShell): <code dir="ltr">Get-FileHash .\Salaty-Windows-x64-Setup.exe</code></li>
+          <li>macOS (Terminal): <code dir="ltr">shasum -a 256 Salaty-macOS-Universal.dmg</code></li>
+          <li>Linux: <code dir="ltr">sha256sum -c --ignore-missing SHA256SUMS.txt</code></li>
+        </ul>
+        <p><a href="https://github.com/InnovAxons-apps/salaty-site/releases">Catatan rilis dan versi sebelumnya</a></p>
+      </details>
+    </section>
     <section>
       <h2>Dukungan</h2>
       <p>Pertanyaan atau kendala: <a href="mailto:innovaxons.apps@gmail.com">innovaxons.apps@gmail.com</a></p>

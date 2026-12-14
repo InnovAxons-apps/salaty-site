@@ -35,6 +35,46 @@
       <p>Salaty shows the five daily prayer times for where you are, plays the athan on time, and works fully offline. It has no ads, no accounts and no tracking, and we collect no data. It also has an optional prayer tracker, with Sunnah prayers, medals and a personal goal, that stays on your phone.</p>
       <p><a class="btn-play" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Get it on Google Play</a></p>
     </section>
+    <section id="download" aria-labelledby="download-title">
+      <h2 id="download-title">Download</h2>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <h3>Android &amp; Wear OS</h3>
+          <p class="muted">Phones and Wear OS watches</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Get it on Google Play</a>
+        </li>
+        <li class="dl-card">
+          <h3>Windows</h3>
+          <p class="muted">Windows 10 and 11, 64-bit</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Setup.exe">Download for Windows</a>
+          <a class="dl-alt" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Portable.zip">Portable .zip (no install)</a>
+        </li>
+        <li class="dl-card">
+          <h3>macOS</h3>
+          <p class="muted">macOS 13 or later, Apple silicon and Intel</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-macOS-Universal.dmg">Download for macOS</a>
+        </li>
+        <li class="dl-card">
+          <h3>Linux</h3>
+          <p class="muted">Ubuntu 22.04 or later, and other Debian-based systems</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Linux.deb">Download .deb</a>
+        </li>
+      </ul>
+      <p class="muted">iPhone and Apple Watch versions are planned.</p>
+      <details>
+        <summary>Install notes and checking your download</summary>
+        <p><strong>Windows:</strong> Windows may say “Windows protected your PC”, because the app is not code-signed yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+        <p><strong>macOS:</strong> The first time, macOS may say it can’t check Salaty, because Apple hasn’t notarized it yet. Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</p>
+        <p><strong>Linux:</strong> Install it with: <code dir="ltr">sudo apt install ./Salaty-Linux.deb</code></p>
+        <p>To check the file arrived intact, compare its SHA-256 fingerprint with the one in <a href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/SHA256SUMS.txt" dir="ltr">SHA256SUMS.txt</a></p>
+        <ul class="cmds">
+          <li>Windows (PowerShell): <code dir="ltr">Get-FileHash .\Salaty-Windows-x64-Setup.exe</code></li>
+          <li>macOS (Terminal): <code dir="ltr">shasum -a 256 Salaty-macOS-Universal.dmg</code></li>
+          <li>Linux: <code dir="ltr">sha256sum -c --ignore-missing SHA256SUMS.txt</code></li>
+        </ul>
+        <p><a href="https://github.com/InnovAxons-apps/salaty-site/releases">Release notes and older versions</a></p>
+      </details>
+    </section>
     <section>
       <h2>Support</h2>
       <p>Questions or problems: <a href="mailto:innovaxons.apps@gmail.com">innovaxons.apps@gmail.com</a></p>

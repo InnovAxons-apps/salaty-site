@@ -5,6 +5,8 @@
   --muted: #64748b;
   --primary: #0f766e;
   --line: #e2e8f0;
+  --on-primary: #ffffff;
+  --code: #eef2f1;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,6 +16,8 @@
     --muted: #94a3b8;
     --primary: #2dd4bf;
     --line: #27303d;
+    --on-primary: #042f2c;
+    --code: #0f141b;
   }
 }
 * { box-sizing: border-box; }
@@ -108,3 +112,54 @@ nav.page-nav {
   background: #B45309;
   color: #fff;
 }
+/* Download section */
+h3 { font-size: 1.05rem; margin: 0; }
+.dl-grid {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: .75rem;
+}
+.dl-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .4rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.dl-card p { margin: 0 0 .35rem; font-size: .9rem; }
+.btn {
+  display: inline-block;
+  margin-top: auto;
+  padding: .6rem 1rem;
+  border-radius: .6rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:focus-visible, .dl-alt:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+.dl-alt { font-size: .85rem; }
+details { margin-top: .5rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+summary { cursor: pointer; font-weight: 600; color: var(--primary); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .85em;
+  background: var(--code);
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  padding: .05rem .3rem;
+  overflow-wrap: anywhere;
+  unicode-bidi: isolate;
+}
+.cmds { padding-inline-start: 1.25rem; }
+.cmds li { margin-bottom: .35rem; }

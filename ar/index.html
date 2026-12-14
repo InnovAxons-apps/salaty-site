@@ -36,6 +36,46 @@
       <p>يعرض صلاتي مواقيت الصلوات الخمس حيث أنت، ويُشغّل الأذان في وقته، ويعمل دون اتصال بالإنترنت بالكامل. لا إعلانات ولا حسابات ولا تتبّع، ولا نجمع أي بيانات. كما يتضمن متتبّعًا اختياريًا للصلوات، مع السنن والأوسمة وهدف شخصي، ويبقى كله على هاتفك.</p>
       <p><a class="btn-play" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">حمّله من Google Play</a></p>
     </section>
+    <section id="download" aria-labelledby="download-title">
+      <h2 id="download-title">التنزيل</h2>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <h3>Android &amp; Wear OS</h3>
+          <p class="muted">للهواتف وساعات Wear OS</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">احصل عليه من Google Play</a>
+        </li>
+        <li class="dl-card">
+          <h3>Windows</h3>
+          <p class="muted">Windows 10 و11، إصدار 64 بت</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Setup.exe">تنزيل لنظام Windows</a>
+          <a class="dl-alt" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Portable.zip">نسخة محمولة بصيغة zip (دون تثبيت)</a>
+        </li>
+        <li class="dl-card">
+          <h3>macOS</h3>
+          <p class="muted">macOS 13 أو أحدث، لأجهزة Apple silicon وIntel</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-macOS-Universal.dmg">تنزيل لنظام macOS</a>
+        </li>
+        <li class="dl-card">
+          <h3>Linux</h3>
+          <p class="muted">Ubuntu 22.04 أو أحدث، والأنظمة الأخرى المبنية على Debian</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Linux.deb">تنزيل حزمة deb</a>
+        </li>
+      </ul>
+      <p class="muted">نسختا iPhone وApple Watch ضمن خططنا القادمة.</p>
+      <details>
+        <summary>ملاحظات التثبيت والتحقق من الملف</summary>
+        <p><strong>Windows:</strong> قد يعرض Windows رسالة «Windows protected your PC» لأن التطبيق غير موقّع رقميًا بعد. اضغط <strong>مزيد من المعلومات</strong> ثم <strong>تشغيل على أي حال</strong>.</p>
+        <p><strong>macOS:</strong> في المرة الأولى قد يقول macOS إنه لا يستطيع التحقق من Salaty لأن Apple لم توثّقه بعد. افتح <strong>إعدادات النظام ← الخصوصية والأمن</strong>، ومرّر للأسفل ثم اضغط <strong>فتح على أي حال</strong>.</p>
+        <p><strong>Linux:</strong> ثبّته بهذا الأمر: <code dir="ltr">sudo apt install ./Salaty-Linux.deb</code></p>
+        <p>للتأكد من أن الملف وصل سليمًا، قارن بصمة SHA-256 الخاصة به بالبصمة المذكورة في <a href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/SHA256SUMS.txt" dir="ltr">SHA256SUMS.txt</a></p>
+        <ul class="cmds">
+          <li>Windows (PowerShell): <code dir="ltr">Get-FileHash .\Salaty-Windows-x64-Setup.exe</code></li>
+          <li>macOS (Terminal): <code dir="ltr">shasum -a 256 Salaty-macOS-Universal.dmg</code></li>
+          <li>Linux: <code dir="ltr">sha256sum -c --ignore-missing SHA256SUMS.txt</code></li>
+        </ul>
+        <p><a href="https://github.com/InnovAxons-apps/salaty-site/releases">ملاحظات الإصدار والإصدارات السابقة</a></p>
+      </details>
+    </section>
     <section>
       <h2>الدعم</h2>
       <p>للأسئلة أو المشكلات: <a href="mailto:innovaxons.apps@gmail.com">innovaxons.apps@gmail.com</a></p>

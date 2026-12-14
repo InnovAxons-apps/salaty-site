@@ -36,6 +36,46 @@
       <p>صلاتی آپ کے مقام کے مطابق روزانہ کی پانچوں نمازوں کے اوقات دکھاتا ہے، وقت پر اذان دیتا ہے، اور مکمل طور پر آف لائن کام کرتا ہے۔ اس میں کوئی اشتہار، اکاؤنٹ یا ٹریکنگ نہیں ہے، اور ہم کوئی ڈیٹا اکٹھا نہیں کرتے۔ اس میں نمازوں کا اختیاری ٹریکر بھی ہے، جس میں سنت نمازیں، تمغے اور ذاتی ہدف شامل ہیں، اور یہ آپ کے فون پر ہی رہتا ہے۔</p>
       <p><a class="btn-play" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Google Play سے حاصل کریں</a></p>
     </section>
+    <section id="download" aria-labelledby="download-title">
+      <h2 id="download-title">ڈاؤن لوڈ</h2>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <h3>Android &amp; Wear OS</h3>
+          <p class="muted">فونز اور Wear OS گھڑیوں کے لیے</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Google Play سے حاصل کریں</a>
+        </li>
+        <li class="dl-card">
+          <h3>Windows</h3>
+          <p class="muted">Windows 10 اور 11، 64 بٹ</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Setup.exe">Windows کے لیے ڈاؤن لوڈ کریں</a>
+          <a class="dl-alt" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Portable.zip">پورٹیبل zip فائل (انسٹال کیے بغیر)</a>
+        </li>
+        <li class="dl-card">
+          <h3>macOS</h3>
+          <p class="muted">macOS 13 یا اس سے نیا، Apple silicon اور Intel</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-macOS-Universal.dmg">macOS کے لیے ڈاؤن لوڈ کریں</a>
+        </li>
+        <li class="dl-card">
+          <h3>Linux</h3>
+          <p class="muted">Ubuntu 22.04 یا اس سے نیا، اور Debian پر مبنی دوسرے سسٹم</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Linux.deb">deb فائل ڈاؤن لوڈ کریں</a>
+        </li>
+      </ul>
+      <p class="muted">iPhone اور Apple Watch کے ورژن ہمارے منصوبے میں شامل ہیں۔</p>
+      <details>
+        <summary>انسٹال کرنے کی ہدایات اور فائل کی جانچ</summary>
+        <p><strong>Windows:</strong> Windows یہ پیغام دکھا سکتا ہے: “Windows protected your PC”، کیونکہ ایپ پر ابھی ڈیجیٹل دستخط نہیں ہیں۔ <strong>More info</strong> پر کلک کریں، پھر <strong>Run anyway</strong> پر۔</p>
+        <p><strong>macOS:</strong> پہلی بار macOS کہہ سکتا ہے کہ وہ Salaty کو جانچ نہیں سکتا، کیونکہ Apple نے ابھی اس کی تصدیق نہیں کی۔ <strong>System Settings ← Privacy &amp; Security</strong> کھولیں، نیچے سکرول کریں اور <strong>Open Anyway</strong> پر کلک کریں۔</p>
+        <p><strong>Linux:</strong> انسٹال کرنے کے لیے یہ کمانڈ چلائیں: <code dir="ltr">sudo apt install ./Salaty-Linux.deb</code></p>
+        <p>یہ یقینی بنانے کے لیے کہ فائل درست حالت میں پہنچی، اس کا SHA-256 فنگر پرنٹ اس فائل میں دیے گئے فنگر پرنٹ سے ملائیں: <a href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/SHA256SUMS.txt" dir="ltr">SHA256SUMS.txt</a></p>
+        <ul class="cmds">
+          <li>Windows (PowerShell): <code dir="ltr">Get-FileHash .\Salaty-Windows-x64-Setup.exe</code></li>
+          <li>macOS (Terminal): <code dir="ltr">shasum -a 256 Salaty-macOS-Universal.dmg</code></li>
+          <li>Linux: <code dir="ltr">sha256sum -c --ignore-missing SHA256SUMS.txt</code></li>
+        </ul>
+        <p><a href="https://github.com/InnovAxons-apps/salaty-site/releases">ریلیز نوٹس اور پرانے ورژن</a></p>
+      </details>
+    </section>
     <section>
       <h2>معاونت</h2>
       <p>سوالات یا مسائل کے لیے: <a href="mailto:innovaxons.apps@gmail.com">innovaxons.apps@gmail.com</a></p>

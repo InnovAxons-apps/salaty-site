@@ -40,7 +40,11 @@ Strictly mirrors the 100% offline, privacy-first architecture of the Salaty appl
 - **Bi-Directional Typography**: Pages in Arabic (`ar`) and Urdu (`ur`) set `dir="rtl"` with customized line-height multipliers for Nastaliq and Arabic script clearance.
 - **Accessibility & Mobile-First**: Responsive down to 360 px width without horizontal scroll (wide data tables scroll internally within containers). Skip-to-content links and high-contrast color palettes (WCAG AA).
 
-## 5. Source of Truth
+## 5. Downloads (`#download`)
+
+Each home page has a `#download` section: Google Play (Android & Wear OS), Windows, macOS and Linux buttons, `SHA256SUMS.txt`, install notes for unsigned apps, and an "iPhone & Apple Watch planned" line. Desktop files are served from GitHub Releases of this repo, not committed. How to cut a release and later move to Cloudflare R2: [RELEASING.md](RELEASING.md). Check the site before pushing: `python3 scripts/check_site.py`.
+
+## 6. Source of Truth
 
 The English privacy policy file in the primary application repository is the **absolute source of truth**:
 - **Location**: `docs/site/privacy.md` in `InnovAxons/Salaty`

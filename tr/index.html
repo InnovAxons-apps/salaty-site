@@ -36,6 +36,46 @@
       <p>Salaty, bulunduğunuz yere göre günlük beş vakit namaz saatini gösterir, ezanı vaktinde okur ve tamamen çevrimdışı çalışır. Reklamsız, hesapsız ve takipsizdir; hiçbir veri toplamayız. Ayrıca isteğe bağlı bir namaz takipçisi de sunar; sünnet namazları, madalyalar ve kişisel bir hedef içerir ve telefonunuzda kalır.</p>
       <p><a class="btn-play" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Google Play'den edinin</a></p>
     </section>
+    <section id="download" aria-labelledby="download-title">
+      <h2 id="download-title">İndir</h2>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <h3>Android &amp; Wear OS</h3>
+          <p class="muted">Telefonlar ve Wear OS saatler</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.innovaxons.salaty">Google Play'den edinin</a>
+        </li>
+        <li class="dl-card">
+          <h3>Windows</h3>
+          <p class="muted">Windows 10 ve 11, 64 bit</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Setup.exe">Windows için indir</a>
+          <a class="dl-alt" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Windows-x64-Portable.zip">Taşınabilir .zip (kurulum gerektirmez)</a>
+        </li>
+        <li class="dl-card">
+          <h3>macOS</h3>
+          <p class="muted">macOS 13 veya üzeri, Apple silikon ve Intel</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-macOS-Universal.dmg">macOS için indir</a>
+        </li>
+        <li class="dl-card">
+          <h3>Linux</h3>
+          <p class="muted">Ubuntu 22.04 veya üzeri ve diğer Debian tabanlı sistemler</p>
+          <a class="btn" href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/Salaty-Linux.deb">.deb indir</a>
+        </li>
+      </ul>
+      <p class="muted">iPhone ve Apple Watch sürümleri planlanıyor.</p>
+      <details>
+        <summary>Kurulum notları ve indirmeyi doğrulama</summary>
+        <p><strong>Windows:</strong> Uygulama henüz dijital olarak imzalanmadığı için Windows “Windows bilgisayarınızı korudu” uyarısını gösterebilir. <strong>Ek bilgi</strong>’ye, ardından <strong>Yine de çalıştır</strong>’a tıklayın.</p>
+        <p><strong>macOS:</strong> İlk açılışta macOS, Salaty’yi denetleyemediğini söyleyebilir; çünkü uygulama henüz Apple tarafından onaylanmadı. <strong>Sistem Ayarları → Gizlilik ve Güvenlik</strong>’i açın, aşağı kaydırın ve <strong>Yine de Aç</strong>’a tıklayın.</p>
+        <p><strong>Linux:</strong> Kurmak için: <code dir="ltr">sudo apt install ./Salaty-Linux.deb</code></p>
+        <p>Dosyanın eksiksiz indiğinden emin olmak için SHA-256 parmak izini şu dosyadakiyle karşılaştırın: <a href="https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/SHA256SUMS.txt" dir="ltr">SHA256SUMS.txt</a></p>
+        <ul class="cmds">
+          <li>Windows (PowerShell): <code dir="ltr">Get-FileHash .\Salaty-Windows-x64-Setup.exe</code></li>
+          <li>macOS (Terminal): <code dir="ltr">shasum -a 256 Salaty-macOS-Universal.dmg</code></li>
+          <li>Linux: <code dir="ltr">sha256sum -c --ignore-missing SHA256SUMS.txt</code></li>
+        </ul>
+        <p><a href="https://github.com/InnovAxons-apps/salaty-site/releases">Sürüm notları ve eski sürümler</a></p>
+      </details>
+    </section>
     <section>
       <h2>Destek</h2>
       <p>Sorularınız veya sorunlar için: <a href="mailto:innovaxons.apps@gmail.com">innovaxons.apps@gmail.com</a></p>
