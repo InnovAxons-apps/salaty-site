@@ -96,6 +96,13 @@ nav.page-nav {
   margin-bottom: 1.5rem;
 }
 
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: center;
+  margin-bottom: 0;
+}
 .btn-play {
   display: inline-flex;
   align-items: center;
@@ -111,6 +118,27 @@ nav.page-nav {
 .btn-play:hover, .btn-play:focus-visible {
   background: #B45309;
   color: #fff;
+}
+.btn-video {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .5rem 1.25rem;
+  border: 1.5px solid var(--primary);
+  background: var(--surface);
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: .75rem;
+}
+.btn-video:hover, .btn-video:focus-visible {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.btn-play:focus-visible, .btn-video:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
 }
 /* Download section */
 h3 { font-size: 1.05rem; margin: 0; }
