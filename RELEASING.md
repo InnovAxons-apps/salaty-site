@@ -22,6 +22,10 @@ https://github.com/InnovAxons-apps/salaty-site/releases/latest/download/<file>
 `releases/latest/download/` always points at the newest release, so the site never needs
 editing for a new version. Android and Wear OS ship through Google Play.
 
+Windows is also in the **Microsoft Store** (product `9PJP5KW1DTQ1`, live since 24 December 2026), and the
+site's main Windows button goes there: `https://apps.microsoft.com/detail/9PJP5KW1DTQ1`. Each Windows
+release also needs a Store package uploaded in Partner Center, or Store users stay on the old version.
+
 ## Cutting a release (vX.Y.Z, semantic versioning)
 
 1. **Pick the version.** Patch (`1.0.1`) for fixes, minor (`1.1.0`) for features, major for breaking changes.
