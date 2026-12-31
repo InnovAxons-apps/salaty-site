@@ -32,9 +32,9 @@ release also needs a Store package uploaded in Partner Center, or Store users st
    Bump the version in each app (macOS `VERSION=`, Windows `<Version>` in `Salaty.App.csproj`, Linux `VERSION` in `build_deb.py`).
 2. **Build** (in `../salaty-app`):
    - macOS: `cd apps/macos && VERSION=X.Y.Z bash scripts/build_dmg.sh`
-   - Windows portable zip: `cd apps/windows && VERSION=X.Y.Z bash scripts/build_windows_zip.sh` (Docker)
-   - Windows installer: run the **Desktop · Windows build** workflow with `version` X.Y.Z, then
-     `gh run download <run-id> --repo InnovAxons-apps/salaty -n Salaty-Windows-Setup -D apps/windows/dist`
+   - Windows installer and portable zip: run the **Desktop · Windows build** workflow with `version` X.Y.Z, then
+     `gh run download <run-id> --repo InnovAxons-apps/salaty -n Salaty-Windows-Setup -D apps/windows/dist` and the
+     same with `-n Salaty-Windows-Portable`. (The zip can also be built in Docker: `VERSION=X.Y.Z bash scripts/build_windows_zip.sh`.)
    - Linux: `cd apps/linux && python3 scripts/build_deb.py`
 3. **Write the notes:** `releases/vX.Y.Z.md` (copy the last one).
 4. **Dry run:** `scripts/release.sh vX.Y.Z` stages the files under `release/dist/vX.Y.Z/` with the
